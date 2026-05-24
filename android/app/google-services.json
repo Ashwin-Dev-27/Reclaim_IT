@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "995230937249",
+    "project_id": "reclaimit-fc507",
+    "storage_bucket": "reclaimit-fc507.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995230937249:android:b535a3fa06626a53e7c0e0",
+        "android_client_info": {
+          "package_name": "com.example.reclaim_it"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "995230937249-80h0in1hirpibscs4thd9b83626kap54.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.reclaim_it",
+            "certificate_hash": "21ebdbad6779c93649fa223147cada1fe088dc66"
+          }
+        },
+        {
+          "client_id": "995230937249-4ufck53l0c9a50d6tqmiai8tcl3o8r0o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6_cF2VdfoBoF490Jnx3m0I6zYvvI_JPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "995230937249-4ufck53l0c9a50d6tqmiai8tcl3o8r0o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
